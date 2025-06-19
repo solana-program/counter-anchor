@@ -11,7 +11,7 @@ import {
   type Address,
   type SOLANA_ERROR__INSTRUCTION_ERROR__CUSTOM,
   type SolanaError,
-} from '@solana/web3.js';
+} from '@solana/kit';
 import { COUNTER_PROGRAM_ADDRESS } from '../programs';
 
 /** InvalidAuthority: The provided authority doesn't match the counter account's authority */

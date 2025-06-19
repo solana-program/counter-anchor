@@ -9,14 +9,14 @@
 import {
   AccountRole,
   isProgramDerivedAddress,
+  upgradeRoleToSigner,
   isTransactionSigner as web3JsIsTransactionSigner,
   type Address,
   type IAccountMeta,
   type IAccountSignerMeta,
   type ProgramDerivedAddress,
   type TransactionSigner,
-  upgradeRoleToSigner,
-} from '@solana/web3.js';
+} from '@solana/kit';
 
 /**
  * Asserts that the given value is not null or undefined.

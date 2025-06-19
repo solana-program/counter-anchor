@@ -2,11 +2,11 @@ import {
   Address,
   Commitment,
   CompilableTransactionMessage,
-  TransactionMessageWithBlockhashLifetime,
   Rpc,
   RpcSubscriptions,
   SolanaRpcApi,
   SolanaRpcSubscriptionsApi,
+  TransactionMessageWithBlockhashLifetime,
   TransactionSigner,
   airdropFactory,
   appendTransactionMessageInstruction,
@@ -21,7 +21,7 @@ import {
   setTransactionMessageFeePayerSigner,
   setTransactionMessageLifetimeUsingBlockhash,
   signTransactionMessageWithSigners,
-} from '@solana/web3.js';
+} from '@solana/kit';
 import { getCreateInstruction } from '../src';
 
 type Client = {

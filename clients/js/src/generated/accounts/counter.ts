@@ -35,7 +35,7 @@ import {
   type MaybeAccount,
   type MaybeEncodedAccount,
   type ReadonlyUint8Array,
-} from '@solana/web3.js';
+} from '@solana/kit';
 
 export const COUNTER_DISCRIMINATOR = new Uint8Array([
   255, 176, 4, 245, 188, 253, 124, 25,
